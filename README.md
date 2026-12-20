@@ -7,7 +7,7 @@
 
 Hello everyone,
 
-<i>I’m Dipu Chauhan, a BCA student and emerging software engineer with a passion for building real-world applications and exploring AI, Generative AI, and MERN stack technologies.
+<i>I’m Dipu Chauhan, a Final year BCA student and emerging software engineer with a passion for building real-world applications and exploring AI, Generative AI, and MERN stack technologies.
 
 Currently, I am focused on strengthening my skills in MERN Stack, Backend Development, Data Structures & Algorithms, DevOps, and AI/ML while working on practical projects to gain hands-on experience.
 
